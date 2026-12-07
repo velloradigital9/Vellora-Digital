@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vellora Digital | Web Design &amp; Development for Growing Businesses</title>
+  <meta name="description" content="Vellora Digital designs and builds modern, responsive websites for small and medium-sized businesses. Strategic web design, development and UI/UX crafted with attention to detail.">
+  <meta name="theme-color" content="#080808">
+  <meta name="color-scheme" content="dark">
+
+  <!-- Open Graph / social -->
+  <!-- NOTE: after publishing, replace the relative og:image / og:url values with absolute URLs of your live site. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Vellora Digital">
+  <meta property="og:title" content="Vellora Digital | Digital Experiences That Move Businesses Forward">
+  <meta property="og:description" content="Strategic web design and development crafted to help businesses establish their digital presence, connect with customers and grow with confidence.">
+  <meta property="og:image" content="assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Vellora Digital logo on a deep black background with gold details">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Vellora Digital">
+  <meta name="twitter:description" content="Strategic web design and development for growing businesses.">
+  <meta name="twitter:image" content="assets/og-image.png">
+
+  <!-- Favicons -->
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <!-- Fonts (system serif/sans fallbacks are defined in style.css) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<!-- SVG sprite: logo + icons -->
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="logo-mark" viewBox="0 0 40 40">
+      <path d="M5 7 L20 35 L35 7" fill="none" stroke="#C6A15B" stroke-width="3" stroke-linecap="square" stroke-linejoin="miter"/>
+      <path d="M13 7 L20 20 L27 7" fill="none" stroke="#A98745" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"/>
+    </symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-layout" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M3 9h18M9 9v11" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+    <symbol id="i-store" viewBox="0 0 24 24"><path d="M4 10l1.5-5h13L20 10M4 10v9h16v-9M4 10c0 1.7 1.3 3 2.7 3s2.6-1.3 2.6-3c0 1.7 1.300 3 2.700 3s2.600-1.300 2.600-3c0 1.700 1.400 3 2.700 3S20 11.700 20 10M10 19v-4h4v4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14.500-4.500L4 8M4 4v4h4M4 13a8 8 0 0 0 14.500 4.500L20 16M20 20v-4h-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-devices" viewBox="0 0 24 24"><rect x="2.500" y="5" width="14" height="10" rx="1.500" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M6 19h7M9.500 15v4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><rect x="17.500" y="9" width="4" height="10" rx="1" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l1-4L16.500 4.500a2 2 0 0 1 3 0l0 0a2 2 0 0 1 0 3L8 19l-4 1zM14.500 6.500l3 3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.500" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 3L5 13.500h6L10 21l8-10.500h-6L13 3z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-mobile" viewBox="0 0 24 24"><rect x="7" y="2.500" width="10" height="19" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 18.500h2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.500-7 10-7 10 7 10 7-3.500 7-10 7S2 12 2 12z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4V5z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M8 9.500h8M8 12.500h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.500-3.300 8-8 9-4.700-1-8-4.500-8-9V6l8-3z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M8.500 12l2.500 2.500 4.500-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="1.500" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M3.500 6.500L12 13l8.500-6.500" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.500" width="14" height="10" rx="1.500" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 10.500V8a4 4 0 0 1 8 0v2.500" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 7.500v5.500M12 16.500v.01" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="brand" href="#home" aria-label="Vellora Digital, home">
+      <svg class="brand-mark" width="34" height="34" aria-hidden="true"><use href="#logo-mark"/></svg>
+      <span class="brand-text">Vellora<span> Digital</span></span>
+    </a>
+
+    <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+      <ul class="nav-list">
+        <li><a class="nav-link" href="#home">Home</a></li>
+        <li><a class="nav-link" href="#services">Services</a></li>
+        <li><a class="nav-link" href="#portfolio">Portfolio</a></li>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+      <a class="btn btn-primary btn-sm nav-cta" href="#contact">Get a Quote</a>
+    </nav>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+      <span class="menu-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home" aria-labelledby="hero-title">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow hero-in" style="--d:0ms">Web design &amp; development</p>
+      <h1 id="hero-title" class="hero-title hero-in" style="--d:100ms">We build digital experiences that <em>move businesses forward.</em></h1>
+      <p class="hero-lead hero-in" style="--d:220ms">Strategic web design and development crafted to help businesses establish their digital presence, connect with customers and grow with confidence.</p>
+      <div class="hero-actions hero-in" style="--d:340ms">
+        <a class="btn btn-primary" href="#contact">Start Your Project <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-ghost" href="#portfolio">Explore Our Work</a>
+      </div>
+    </div>
+
+    <div class="hero-visual hero-in" style="--d:300ms" aria-hidden="true">
+      <div class="mock-browser">
+        <div class="mock-bar"><i></i><i></i><i></i><span class="mock-url"></span></div>
+        <div class="mock-page">
+          <div class="mock-nav"><b></b><span></span><span></span><span></span></div>
+          <div class="mock-hero">
+            <div class="mock-h"></div>
+            <div class="mock-h short"></div>
+            <div class="mock-p"></div>
+            <div class="mock-p mid"></div>
+            <div class="mock-btns"><u></u><s></s></div>
+          </div>
+          <div class="mock-cards"><div></div><div></div><div></div></div>
+        </div>
+      </div>
+      <div class="mock-phone">
+        <div class="mock-notch"></div>
+        <div class="mp-line w60"></div>
+        <div class="mp-line w90"></div>
+        <div class="mp-block"></div>
+        <div class="mp-line w75"></div>
+        <div class="mp-btn"></div>
+      </div>
+      <span class="hero-line"></span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="section" id="services" aria-labelledby="services-title">
+  <div class="container">
+    <header class="section-head reveal">
+      <p class="eyebrow">Services</p>
+      <h2 id="services-title">What We Do</h2>
+      <p class="section-lead">Digital solutions designed to transform ideas into meaningful online experiences.</p>
+    </header>
+
+    <div class="grid grid-3">
+      <article class="card service reveal" id="service-development">
+        <svg class="card-icon" aria-hidden="true"><use href="#i-code"/></svg>
+        <h3>Website Development</h3>
+        <p>Custom websites designed around each business, with responsive layouts and modern functionality.</p>
+      </article>
+      <article class="card service reveal" id="service-landing" style="--d:80ms">
+        <svg class="card-icon" aria-hidden="true"><use href="#i-layout"/></svg>
+        <h3>Landing Pages</h3>
+        <p>Focused pages designed to present products and services, and to generate inquiries.</p>
+      </article>
+      <article class="card service reveal" id="service-business" style="--d:160ms">
+        <svg class="card-icon" aria-hidden="true"><use href="#i-store"/></svg>
+        <h3>Business Websites</h3>
+        <p>Professional websites for local businesses and growing companies.</p>
+      </article>
+      <article class="card service reveal" id="service-redesign">
+        <svg class="card-icon" aria-hidden="true"><use href="#i-refresh"/></svg>
+        <h3>Website Redesign</h3>
+        <p>Modernization of outdated websites with improved design and usability.</p>
+      </article>
+      <article class="card service reveal" id="service-responsive" style="--d:80ms">
+        <svg class="card-icon" aria-hidden="true"><use href="#i-devices"/></svg>
+        <h3>Responsive Design</h3>
+        <p>Optimized experiences for desktop, tablet and mobile devices.</p>
+      </article>
+      <article class="card service reveal" id="service-uiux" style="--d:160ms">
+        <svg class="card-icon" aria-hidden="true"><use href="#i-pen"/></svg>
+        <h3>UI/UX Design</h3>
+        <p>Intuitive interfaces focused on usability, clarity and visual consistency.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PORTFOLIO ============ -->
+<section class="section section-alt" id="portfolio" aria-labelledby="portfolio-title">
+  <div class="container">
+    <header class="section-head reveal">
+      <p class="eyebrow">Portfolio</p>
+      <h2 id="portfolio-title">Selected Projects</h2>
+      <p class="section-lead">A selection of digital experiences designed with purpose, precision and attention to detail.</p>
+    </header>
+
+    <article class="project reveal" aria-labelledby="pizza-title">
+      <div class="project-preview" aria-hidden="true">
+        <!-- Desktop mockup -->
+        <div class="pz-desktop">
+          <div class="mock-bar"><i></i><i></i><i></i><span class="mock-url">labellapizza.demo</span></div>
+          <div class="pz-site">
+            <div class="pz-nav"><strong>La Bella <em>Pizza</em></strong><span>Menu</span><span>Story</span><span>Order</span></div>
+            <div class="pz-hero">
+              <div class="pz-copy">
+                <small>Wood-fired · Concept</small>
+                <h4>Honest pizza,<br>made fresh.</h4>
+                <div class="pz-cta"><b>View the menu</b><b class="wa">Order on WhatsApp</b></div>
+              </div>
+              <div class="pz-pizza"><span></span></div>
+            </div>
+            <div class="pz-row"><div><i></i><b>Margherita</b></div><div><i></i><b>Quattro Formaggi</b></div><div><i></i><b>Diavola</b></div></div>
+          </div>
+        </div>
+        <!-- Mobile mockup -->
+        <div class="pz-phone">
+          <div class="mock-notch"></div>
+          <div class="pz-ph-head"><strong>La Bella <em>Pizza</em></strong></div>
+          <div class="pz-item"><div><b>Margherita</b><span>Tomato, mozzarella, basil</span></div><u>+</u></div>
+          <div class="pz-item"><div><b>Quattro Formaggi</b><span>Four-cheese blend</span></div><u>+</u></div>
+          <div class="pz-item"><div><b>Diavola</b><span>Spicy salami, chili oil</span></div><u>+</u></div>
+          <div class="pz-wa">Send order via WhatsApp</div>
+        </div>
+      </div>
+
+      <div class="project-info">
+        <div class="project-meta">
+          <span class="tag">Restaurant Website</span>
+          <span class="tag tag-demo">Demonstration project</span>
+        </div>
+        <h3 id="pizza-title">La Bella Pizza</h3>
+        <p>A modern website concept for a fictional pizzeria, featuring a digital menu, responsive design and WhatsApp ordering interface.</p>
+        <p class="project-note">This is a demonstration project created to showcase our design and development approach. It is not a real client.</p>
+        <button class="link-btn" type="button" data-open-dialog="pizza-dialog">View concept details <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      </div>
+    </article>
+
+    <div class="project-next reveal">
+      <p>Your project could be featured here next.</p>
+      <a class="link-btn" href="#contact">Tell us about it <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="section" id="process" aria-labelledby="process-title">
+  <div class="container">
+    <header class="section-head reveal">
+      <p class="eyebrow">Process</p>
+      <h2 id="process-title">How We Work</h2>
+    </header>
+
+    <ol class="steps">
+      <li class="step reveal">
+        <span class="step-num" aria-hidden="true">01</span>
+        <h3>Discovery</h3>
+        <p>Understanding the client's business, goals and requirements.</p>
+      </li>
+      <li class="step reveal" style="--d:100ms">
+        <span class="step-num" aria-hidden="true">02</span>
+        <h3>Strategy &amp; Design</h3>
+        <p>Planning the structure, visual identity and user experience.</p>
+      </li>
+      <li class="step reveal" style="--d:200ms">
+        <span class="step-num" aria-hidden="true">03</span>
+        <h3>Development</h3>
+        <p>Building, testing and optimizing the website.</p>
+      </li>
+      <li class="step reveal" style="--d:300ms">
+        <span class="step-num" aria-hidden="true">04</span>
+        <h3>Delivery</h3>
+        <p>Final review, publication and project handover.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="section section-alt" id="about" aria-labelledby="about-title">
+  <div class="container about-grid">
+    <div class="about-copy reveal">
+      <p class="eyebrow">About</p>
+      <h2 id="about-title">Digital Excellence Through Thoughtful Design</h2>
+      <p class="section-lead">At Vellora Digital, we believe every business deserves a strong digital presence. Our approach combines thoughtful design, modern development and attention to detail to create websites that communicate value and make a lasting impression.</p>
+    </div>
+    <div class="about-panel reveal" style="--d:120ms" aria-hidden="true">
+      <svg class="about-mark" viewBox="0 0 40 40"><use href="#logo-mark"/></svg>
+      <ul class="about-list">
+        <li>Thoughtful design</li>
+        <li>Modern development</li>
+        <li>Attention to detail</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY CHOOSE US ============ -->
+<section class="section" id="why" aria-labelledby="why-title">
+  <div class="container">
+    <header class="section-head reveal">
+      <p class="eyebrow">Why Vellora</p>
+      <h2 id="why-title">Why Choose Us</h2>
+    </header>
+
+    <div class="grid grid-3">
+      <article class="card why reveal">
+        <svg class="card-icon" aria-hidden="true"><use href="#i-target"/></svg>
+        <h3>Tailored Solutions</h3>
+        <p>Every project is shaped around the business, its audience and its goals, never a one-size-fits-all template.</p>
+      </article>
+      <article class="card why reveal" style="--d:80ms">
+        <svg class="card-icon" aria-hidden="true"><use href="#i-bolt"/></svg>
+        <h3>Modern Technology</h3>
+        <p>Clean, standards-based code built with current web technologies for speed and maintainability.</p>
+      </article>
+      <article class="card why reveal" style="--d:160ms">
+        <svg class="card-icon" aria-hidden="true"><use href="#i-mobile"/></svg>
+        <h3>Responsive Experiences</h3>
+        <p>Interfaces designed to feel natural and comfortable on desktop, tablet and mobile.</p>
+      </article>
+      <article class="card why reveal">
+        <svg class="card-icon" aria-hidden="true"><use href="#i-eye"/></svg>
+        <h3>Attention to Detail</h3>
+        <p>Spacing, typography and interaction are refined until every element feels intentional.</p>
+      </article>
+      <article class="card why reveal" style="--d:80ms">
+        <svg class="card-icon" aria-hidden="true"><use href="#i-chat"/></svg>
+        <h3>Clear Communication</h3>
+        <p>A straightforward process with clear expectations at every stage of the project.</p>
+      </article>
+      <article class="card why reveal" style="--d:160ms">
+        <svg class="card-icon" aria-hidden="true"><use href="#i-shield"/></svg>
+        <h3>Quality-Focused Development</h3>
+        <p>Careful testing and review before anything goes live.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section section-alt contact" id="contact" aria-labelledby="contact-title">
+  <div class="container contact-grid">
+    <div class="contact-copy reveal">
+      <p class="eyebrow">Contact</p>
+      <h2 id="contact-title">Let's Build Something Exceptional.</h2>
+      <p class="section-lead">Have a project in mind? Tell us about your business and what you would like to achieve.</p>
+
+      <ul class="contact-points">
+        <li>
+          <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+          <span>
+            <small>Email</small>
+            <a href="mailto:velloradigital0@gmail.com" data-contact-email>velloradigital0@gmail.com</a>
+          </span>
+        </li>
+        <li>
+          <svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg>
+          <span>
+            <small>Your privacy</small>
+            The details you share are used only to respond to your inquiry.
+          </span>
+        </li>
+      </ul>
+    </div>
+
+    <form class="form reveal" id="contact-form" style="--d:120ms" novalidate>
+      <div class="field">
+        <label for="f-name">Full name <span class="req" aria-hidden="true">*</span></label>
+        <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err">
+        <p class="field-error" id="f-name-err" hidden></p>
+      </div>
+
+      <div class="field">
+        <label for="f-business">Business name <span class="opt">(optional)</span></label>
+        <input id="f-business" name="business" type="text" autocomplete="organization">
+      </div>
+
+      <div class="field">
+        <label for="f-email">Email address <span class="req" aria-hidden="true">*</span></label>
+        <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="f-email-err">
+        <p class="field-error" id="f-email-err" hidden></p>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="f-type">Type of project <span class="req" aria-hidden="true">*</span></label>
+          <select id="f-type" name="type" required aria-describedby="f-type-err">
+            <option value="" selected disabled>Select an option</option>
+            <option>Website development</option>
+            <option>Landing page</option>
+            <option>Business website</option>
+            <option>Website redesign</option>
+            <option>UI/UX design</option>
+            <option>Not sure yet</option>
+          </select>
+          <p class="field-error" id="f-type-err" hidden></p>
+        </div>
+        <div class="field">
+          <label for="f-budget">Estimated budget <span class="opt">(optional)</span></label>
+          <select id="f-budget" name="budget">
+            <option value="" selected>Prefer to discuss</option>
+            <option>up to R$ 250</option>
+            <option>R$ 251 – R$ 400</option>
+            <option>R$ 401 – R$ 600</option>
+            <option>Above R$ 600</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="f-message">Project description <span class="req" aria-hidden="true">*</span></label>
+        <textarea id="f-message" name="message" rows="5" required minlength="20" aria-describedby="f-message-err"></textarea>
+        <p class="field-error" id="f-message-err" hidden></p>
+      </div>
+
+      <!-- Honeypot: hidden from people, catches basic bots -->
+      <div class="hp" aria-hidden="true">
+        <label for="f-website">Leave this field empty</label>
+        <input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off">
+      </div>
+
+      <div class="field field-consent">
+        <label class="check">
+          <input id="f-consent" name="consent" type="checkbox" required aria-describedby="f-consent-err">
+          <span>I agree that Vellora Digital may use the information above to reply to my inquiry.</span>
+        </label>
+        <p class="field-error" id="f-consent-err" hidden></p>
+      </div>
+
+      <button class="btn btn-primary btn-block" type="submit" id="f-submit">Send Inquiry <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+
+      <div class="form-status" id="form-status" role="status" aria-live="polite" tabindex="-1" hidden></div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="#home" aria-label="Vellora Digital, back to top">
+        <svg class="brand-mark" width="34" height="34" aria-hidden="true"><use href="#logo-mark"/></svg>
+        <span class="brand-text">Vellora<span> Digital</span></span>
+      </a>
+      <p>Strategic web design and development for small and medium-sized businesses.</p>
+    </div>
+
+    <nav aria-label="Footer navigation">
+      <h2 class="footer-title">Navigate</h2>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <nav aria-label="Footer services">
+      <h2 class="footer-title">Services</h2>
+      <ul>
+        <li><a href="#service-development">Website Development</a></li>
+        <li><a href="#service-landing">Landing Pages</a></li>
+        <li><a href="#service-business">Business Websites</a></li>
+        <li><a href="#service-redesign">Website Redesign</a></li>
+        <li><a href="#service-uiux">UI/UX Design</a></li>
+      </ul>
+    </nav>
+
+    <div>
+      <h2 class="footer-title">Contact</h2>
+      <ul>
+        <li><a href="mailto:velloradigital0@gmail.com" data-contact-email>velloradigital0@gmail.com</a></li>
+        <li><a href="#contact">Request a quote</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>&copy; <span id="year">2026</span> Vellora Digital. All rights reserved.</p>
+    <a href="#top" class="to-top">Back to top <svg class="icon up" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  </div>
+</footer>
+
+<!-- ============ PROJECT DIALOG ============ -->
+<dialog class="dialog" id="pizza-dialog" aria-labelledby="pizza-dialog-title">
+  <div class="dialog-inner">
+    <button class="dialog-close" type="button" data-close-dialog aria-label="Close details"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <p class="eyebrow">Demonstration project</p>
+    <h3 id="pizza-dialog-title">La Bella Pizza</h3>
+    <p>A concept for a fictional pizzeria, created to show how we approach a restaurant website from structure to interface. It is not a real client and does not represent real business results.</p>
+    <ul class="dialog-list">
+      <li><strong>Digital menu.</strong> A clear, scannable menu designed to be read comfortably on a phone.</li>
+      <li><strong>Responsive design.</strong> The layout adapts between desktop and mobile instead of simply shrinking.</li>
+      <li><strong>WhatsApp ordering interface.</strong> An ordering flow concept that prepares a message for the restaurant to receive.</li>
+    </ul>
+    <div class="dialog-actions">
+      <a class="btn btn-primary btn-sm" href="#contact" data-close-dialog>Start a similar project</a>
+      <button class="btn btn-ghost btn-sm" type="button" data-close-dialog>Close</button>
+    </div>
+  </div>
+</dialog>
+
+<script src="script.js" defer></script>
+</body>
+</html>
