@@ -18,7 +18,7 @@
      ---------------------------------------------------------- */
   var CONFIG = {
     CONTACT_EMAIL: 'velloradigital0@gmail.com',
-    FORM_ENDPOINT: ''
+    FORM_ENDPOINT: 'https://formspree.io/f/xnpvqedr'
   };
 
   var $ = function (sel, ctx) { return (ctx || document).querySelector(sel); };
